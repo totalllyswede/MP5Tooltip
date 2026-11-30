@@ -10,6 +10,8 @@ An addon for **WoW: Forever 1.60.1** that adds MP5 information to the tooltip yo
 | Total MP5 | MP5 from gear plus mana regen from spirit, while not casting |
 | Total MP5 while casting | MP5 from gear plus the mana regen from spirit you keep while casting |
 
+<img width="604" height="517" alt="mp5" src="https://github.com/user-attachments/assets/77473412-dce3-48b9-8365-054079240486" />
+
 ## Installation
 
 1. Close the game.
