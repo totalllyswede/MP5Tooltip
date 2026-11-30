@@ -26,9 +26,8 @@ If you are updating from an older version, replace the old folder.
 
 ## Notes
 
-- The total lines are hidden in combat if the game hides the spirit regen value.
 - Greyed out (inactive) set bonuses are not counted.
-- The addon only reads the character sheet and adds lines to the tooltip. It does not change Blizzard's stat tables, so it does not cause secret value or taint errors on the character window.
+- The addon only reads the character sheet and adds lines to the tooltip. It does not change Blizzard's stat tables which causes errors.
 - There are no settings or slash commands.
 
 ## Author
