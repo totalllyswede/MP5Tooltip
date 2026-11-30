@@ -1,0 +1,7 @@
+## Interface: 16001
+## Title: MP5Tooltip
+## Notes: Adds MP5 from gear, total MP5 and total MP5 while casting to the Mana tooltip on the character sheet.
+## Author: Olzon
+## Version: 1.0
+## IconTexture: Interface\AddOns\MP5Tooltip\icon.tga
+MP5Tooltip.lua
